@@ -1,0 +1,15 @@
+Flask
+Flask-Cors
+PyPDF2
+reportlab
+numpy
+pandas
+nltk
+deep-translator
+langdetect
+gTTS
+pydub
+torch
+transformers
+indicnlp
+gunicorn==20.1.0 # Required for production deployments
